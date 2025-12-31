@@ -14,7 +14,6 @@ Users can enter a city name and see the current temperature.
 - Şehir adı girerek hava durumu sorgulama / Check weather by entering a city name  
 - Gerçek koordinatlara göre sıcaklık bilgisi / Temperature based on real coordinates  
 - Enter tuşu veya buton ile çalışma / Works with Enter key or button  
-- Dark tema arayüz / Dark theme GUI  
 
 ---
 
